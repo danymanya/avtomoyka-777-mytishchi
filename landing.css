@@ -299,12 +299,3 @@ h3{font-size:clamp(25px,2.7vw,38px);line-height:1.12}
 
 /* ADS STUDIO wordmark replaces the source brand mark; all template layout/styling is preserved. */
 .wordmark{width:180px;display:grid;justify-content:start;gap:4px}.wordmark b{font:600 19px/1.1 Manrope,Arial,sans-serif;letter-spacing:.11em}.wordmark span{font-size:8px;letter-spacing:.2em;color:var(--muted)}.brand-logo{display:none!important}.site-footer .wordmark{width:auto}@media(max-width:740px){.wordmark,.site-footer .wordmark{width:auto}.wordmark b{font-size:16px}.wordmark span{font-size:7px}}
-/* Single full-width cover and inline callback, as in the approved reference. */
-.hero .hero-art img{object-position:center 51%}
-.quote-zone .quote-band.callback-band{display:block;width:min(600px,calc(100% - 36px));margin-inline:auto}
-#callback-demo{background:#f1f0eb;padding:clamp(20px,5vw,30px)}
-#callback-demo h2{color:#151719;font-size:clamp(32px,6vw,48px);letter-spacing:-.06em;line-height:1.07;margin:0 0 14px}
-#callback-demo .callback-intro{color:#575e64;margin-bottom:clamp(24px,6vw,40px)}
-#callback-demo input:not([type=checkbox]){min-height:56px}
-#callback-demo select{min-height:54px}
-#callback-status{white-space:pre-wrap;overflow-wrap:anywhere}
